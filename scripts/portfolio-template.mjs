@@ -75,7 +75,7 @@ export function renderPortfolio({ portraitSrc }) {
     .project-card p{position:relative;z-index:1;max-width:560px;margin:0;color:#c8d2e2;font-size:14px}
     .project-link{position:relative;z-index:1;display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:#fff;font-size:13px;font-weight:800}
     .project-link::after{content:"↗";color:var(--gold)}
-    .activity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
     .activity{min-height:230px;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--paper)}
     .activity .date{margin-bottom:40px}.activity p{margin-top:auto}
     .credential-strip{display:grid;grid-template-columns:1.2fr repeat(3,1fr);margin-top:54px;border:1px solid var(--line);border-radius:22px;background:var(--paper);overflow:hidden}
@@ -149,10 +149,8 @@ export function renderPortfolio({ portraitSrc }) {
     <section class="section shell" id="activities">
       <div class="section-head"><p class="section-kicker">Activities</p><h2><span class="en">Field work, content, and commerce.</span><span class="ko">현장, 콘텐츠, 커머스를 잇습니다.</span></h2></div>
       <div class="activity-grid">
-        <article class="activity"><span class="date">Sep — Dec 2026</span><h3>P-Practical Project</h3><p class="org">Lotte Home Shopping</p><p><span class="en">Main PD for 2 live broadcasts · ₩2.15M in sales · Product sourcing · Reels with 6K views</span><span class="ko">라이브 방송 2회 메인 PD · 누적 판매 215만 원 · 상품 소싱 · 릴스 조회수 6천</span></p></article>
-        <article class="activity"><span class="date">Sep — Nov 2026</span><h3>KNOT Supporters · Grand Prize</h3><p class="org">Korea Tourism Organization</p><p><span class="en">1st of 8 teams · Tourism route planning · Field testing with foreign visitors · Reels production</span><span class="ko">8개 조 중 1위(대상) · 관광 코스 기획 · 외국인 동행 테스트 · 릴스 제작</span></p></article>
-        <article class="activity"><span class="date">Internship · Final round</span><h3>Saldoce Fine Food</h3><p class="org">Australia</p><p><span class="en">Reached the final interview round · Built an EU market-targeting marketing strategy deck</span><span class="ko">최종(2차) 면접 진출 · EU 시장 타깃 마케팅 전략 PPT 제작</span></p></article>
-        <article class="activity"><span class="date">Jun 2025 — Present</span><h3>Content Creator</h3><p class="org">Naver Clip · YouTube</p><p><span class="en">Naver Clip 600+ followers · YouTube 980 subscribers, top video 100K views</span><span class="ko">네이버 클립 팔로워 600명+ · 유튜브 구독자 980명, 최고 조회수 10만 회</span></p></article>
+        <article class="activity"><span class="date">Sep — Dec 2026</span><h3><span class="en">Lotte Home Shopping Project</span><span class="ko">롯데홈쇼핑 프로젝트</span></h3><p class="org">Lotte Home Shopping</p><p><span class="en">Main PD for 2 live broadcasts · ₩2.15M in sales · Product sourcing · Reels with 6K views</span><span class="ko">라이브 방송 2회 메인 PD · 누적 판매 215만 원 · 상품 소싱 · 릴스 조회수 6천</span></p></article>
+        <article class="activity"><span class="date">Sep — Nov 2026</span><h3>KNOT Supporters · Grand Prize</h3><p class="org">Korea Tourism Organization</p><p><span class="en">1st of 8 teams · Tourism route planning · Field testing with foreign visitors · Reels production</span><span class="ko">8개 조 중 1위(대상) · 관광 코스 기획 · 외국인 동행 테스트 · 릴스 제작</span></p></article>        <article class="activity"><span class="date">Jun 2025 — Present</span><h3>Content Creator</h3><p class="org">Naver Clip · YouTube</p><p><span class="en">Naver Clip 600+ followers · YouTube 980 subscribers, top video 100K views</span><span class="ko">네이버 클립 팔로워 600명+ · 유튜브 구독자 980명, 최고 조회수 10만 회</span></p></article>
       </div>
       <div class="credential-strip">
         <div class="credential-intro"><p class="eyebrow" style="color:var(--gold);margin-bottom:8px">Language</p><p><span class="en">Professional English communication for research, teaching, and presentations.</span><span class="ko">리서치, 강의, 발표에 활용 가능한 영어 커뮤니케이션 역량.</span></p></div>
