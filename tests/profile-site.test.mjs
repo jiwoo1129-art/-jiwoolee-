@@ -52,9 +52,9 @@ test('renders two distinct calls to action', async () => {
   assert.doesNotMatch(html, /comply-ai-beauty-listing-studio-copy\.jiwoolee1129\.chatgpt\.site/);
 });
 
-test('renders three project cards and timeline content', async () => {
+test('renders two project cards and timeline content', async () => {
   const html = await loadBuiltHtml();
-  assert.equal((html.match(/class="project-card/g) || []).length, 3);
+  assert.equal((html.match(/class="project-card/g) || []).length, 2);
   assert.match(html, /class="timeline"/);
   assert.match(html, /English Conversation Instructor/);
   assert.match(html, /KNOT Supporters/);
